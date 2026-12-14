@@ -21,7 +21,7 @@ import pandas as pd
 
 from travou import engine as e
 
-SAIDA = Path(__file__).resolve().parent.parent / "EVIDENCIAS_CASE"
+SAIDA = Path(__file__).resolve().parent / "EVIDENCIAS_CASE"
 GRAF = SAIDA / "graficos"
 CORES = {"FALHA": "#FF4757", "JOGO": "#C8FF00", "NORMALIZADO": "#3498DB", "INCONCLUSIVO": "#FFCC00"}
 FUNDO, CARD, CINZA, LIMAO, BRANCO = "#090D16", "#151C2C", "#9DA5B4", "#C8FF00", "#FFFFFF"

@@ -12,7 +12,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 URL = os.environ.get("TRAVOU_URL", "http://127.0.0.1:8501")
-SAIDA = Path(__file__).resolve().parent.parent / "EVIDENCIAS_CASE" / "capturas"
+SAIDA = Path(__file__).resolve().parent / "EVIDENCIAS_CASE" / "capturas"
 AVANÇAR = "▶| Avançar mensagem"
 
 

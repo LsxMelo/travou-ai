@@ -6,11 +6,11 @@ __pycache__/
 # pacotes gerados
 *.zip
 
-# apresentação final (case de processo seletivo) — publicar somente se desejar
+# apresentação do case e fontes: não fazem parte do site
 Travou_Ai_Case.pdf
 Travou_Ai_Case.pptx
-apresentacao/preview/
+apresentacao/
 
 # arquivos gerados em tempo de execução
-TRAVOU_AI/dados/historico_alertas.csv
-TRAVOU_AI/dados/validacao_humana.csv
+dados/historico_alertas.csv
+dados/validacao_humana.csv

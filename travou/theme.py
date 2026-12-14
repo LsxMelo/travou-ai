@@ -134,7 +134,9 @@ ul[role="listbox"], [role="listbox"] li {{ background-color:#0E131F; color:{COR[
 .stProgress > div > div {{ background:{COR['limao']}; }}
 .stProgress [data-testid="stProgressText"] {{ color:#090D16; font-size:12px; }}
 .stTextInput input {{ color:{COR['branco']}; }}
-[data-testid="stToolbar"], [data-testid="stDecoration"], #stDeployButton {{ display:none; }}
+/* esconde só o menu "Deploy"/hambúrguer; a barra de ferramentas fica visível porque a seta
+   que reabre a barra lateral (stExpandSidebarButton) mora dentro dela */
+[data-testid="stDecoration"], [data-testid="stAppDeployButton"], [data-testid="stToolbarActions"], #MainMenu, #stDeployButton {{ display:none; }}
 .stAlert {{ border-radius:12px; }}
 .stCaption, .stCaption p {{ color:{COR['cinza']}; }}
 </style>

@@ -1,0 +1,31 @@
+id;mensagem;ia;justificativa_ia
+01;Gol de cabeça, que golaço!;JOGO;Elogio a gol de cabeça, nada sobre a transmissão
+02;A imagem travou de novo, alguém mais?;FALHA;Relata travamento da imagem, a pergunta não anula o relato
+03;Ela travou o chute na hora H, que defesa!;JOGO;Travou o chute significa defesa, é lance esportivo
+04;Minha tela virou uma foto, mas o áudio segue normal;FALHA;Metáfora: tela virou foto equivale a imagem congelada, áudio normal
+05;kkkkk o narrador tá mais travado que a imagem;FALHA;Humor, mas a comparação pressupõe imagem e narrador travados
+06;Aqui também tá parado;FALHA;Relata que a transmissão está parada para este espectador
+07;Pra mim também!;INCONCLUSIVO;Sem contexto, não indica o que também aconteceu
+08;Voltou! A imagem voltou agora;NORMALIZADO;Informa explicitamente que a imagem voltou a funcionar
+09;Que falta absurda no meio-campo;JOGO;Reclamação de falta na partida, sem falha técnica
+10;Travou?;INCONCLUSIVO;Pergunta isolada, sem relato de travamento
+11;Tá rodando normal aqui, só vocês?;INCONCLUSIVO;Diz que está normal, não relata falha nem recuperação
+12;O VAR travou a partida inteira, que demora;JOGO;Travou significa atrasou a partida, reclamação do VAR
+13;Caiu o sinal da live aqui, só o som continua;FALHA;Queda do sinal, imagem paralisada, apenas o áudio continua
+14;Minha internet é que travou, não a live;INCONCLUSIVO;Atribui o travamento à internet do espectador, não à live
+15;Eita, a zagueira travou o ataque inteiro;JOGO;Zagueira travou o ataque, lance de defesa
+16;Que travada da zaga, o atacante passou fácil;JOGO;Travada da zaga é lance esportivo, não falha técnica
+17;Tá congelado aqui, o jogo ficou parado na tela;FALHA;Relato explícito de imagem congelada e parada na tela
+18;A transmissão congelou no escanteio;FALHA;Transmissão congelou, o escanteio é apenas o momento
+19;Imagem pixelada e parada, tá complicado;FALHA;Relata imagem pixelada e paralisada
+20;Esse juiz travou o jogo com cartão atrás de cartão;JOGO;Juiz travou o jogo com cartões, assunto de arbitragem
+21;Já voltou, valeu equipe;NORMALIZADO;Relata retorno da transmissão e agradece a equipe
+22;kkkk minha tela congelou na cara da atacante, que expressão;FALHA;Tela congelou de fato, o humor não anula o relato
+23;Aqui funcionando normal, mas vi reclamação no chat;INCONCLUSIVO;Está normal para ele, reclamações alheias sem detalhe
+24;Tá rodando de novo? Não sei, faz um tempo parado;FALHA;Pergunta acompanhada de relato, ficou um tempo parado
+25;Que golaço, minha vó assistindo comigo chorou;JOGO;Elogio ao gol e emoção, nada sobre a transmissão
+26;Parou tudo, só o chat anda;FALHA;Tudo parado, apenas o chat continua funcionando
+27;Congelou no meio da jogada, perdi o gol;FALHA;Congelamento explícito, fez o espectador perder o gol
+28;Tudo ok por aqui;INCONCLUSIVO;Sem relato de falha ou recuperação, apenas normalidade
+29;Ela congelou na cara do gol!;JOGO;Jogadora congelou, lance esportivo, não é a imagem
+30;Imagem normalizou, mas ficou um tempo ruim;NORMALIZADO;Falha seguida de recuperação, vale o último estado informado

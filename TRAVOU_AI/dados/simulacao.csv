@@ -1,0 +1,19 @@
+segundo,autor,id_mensagem,mensagem,categoria,conta_falha,espectadores_na_janela,recuperacao,evento,metodo
+0,A,03,"Ela travou o chute na hora H, que defesa!",JOGO,False,0,False,—,IA
+3,B,12,"O VAR travou a partida inteira, que demora",JOGO,False,0,False,—,IA
+6,C,15,"Eita, a zagueira travou o ataque inteiro",JOGO,False,0,False,—,IA
+25,D,02,"A imagem travou de novo, alguém mais?",FALHA,True,1,False,relato de falha,IA
+27,D,17,"Tá congelado aqui, o jogo ficou parado na tela",FALHA,True,1,False,relato de falha,IA
+29,E,04,"Minha tela virou uma foto, mas o áudio segue normal",FALHA,True,2,False,relato de falha,IA
+31,F,19,"Imagem pixelada e parada, tá complicado",FALHA,True,3,False,ALERTA GERADO,IA
+33,G,10,Travou?,INCONCLUSIVO,False,0,False,—,IA
+37,H,08,Voltou! A imagem voltou agora,NORMALIZADO,False,0,True,sinal de recuperação registrado,IA
+0,A,03,"Ela travou o chute na hora H, que defesa!",JOGO,True,1,False,relato de falha,PK
+3,B,12,"O VAR travou a partida inteira, que demora",JOGO,True,2,False,relato de falha,PK
+6,C,15,"Eita, a zagueira travou o ataque inteiro",JOGO,True,3,False,ALERTA GERADO,PK
+25,D,02,"A imagem travou de novo, alguém mais?",FALHA,True,1,False,relato de falha,PK
+27,D,17,"Tá congelado aqui, o jogo ficou parado na tela",FALHA,True,1,False,relato de falha,PK
+29,E,04,"Minha tela virou uma foto, mas o áudio segue normal",FALHA,False,0,False,—,PK
+31,F,19,"Imagem pixelada e parada, tá complicado",FALHA,False,0,False,—,PK
+33,G,10,Travou?,INCONCLUSIVO,True,2,False,relato de falha,PK
+37,H,08,Voltou! A imagem voltou agora,NORMALIZADO,False,0,False,—,PK

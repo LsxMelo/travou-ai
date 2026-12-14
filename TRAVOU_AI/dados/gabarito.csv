@@ -1,0 +1,31 @@
+id,mensagem,humana,justificativa,ia
+01,"Gol de cabeça, que golaço!",,,JOGO
+02,"A imagem travou de novo, alguém mais?",,,FALHA
+03,"Ela travou o chute na hora H, que defesa!",,,JOGO
+04,"Minha tela virou uma foto, mas o áudio segue normal",,,FALHA
+05,kkkkk o narrador tá mais travado que a imagem,,,FALHA
+06,Aqui também tá parado,,,FALHA
+07,Pra mim também!,,,INCONCLUSIVO
+08,Voltou! A imagem voltou agora,,,NORMALIZADO
+09,Que falta absurda no meio-campo,,,JOGO
+10,Travou?,,,INCONCLUSIVO
+11,"Tá rodando normal aqui, só vocês?",,,INCONCLUSIVO
+12,"O VAR travou a partida inteira, que demora",,,JOGO
+13,"Caiu o sinal da live aqui, só o som continua",,,FALHA
+14,"Minha internet é que travou, não a live",,,INCONCLUSIVO
+15,"Eita, a zagueira travou o ataque inteiro",,,JOGO
+16,"Que travada da zaga, o atacante passou fácil",,,JOGO
+17,"Tá congelado aqui, o jogo ficou parado na tela",,,FALHA
+18,A transmissão congelou no escanteio,,,FALHA
+19,"Imagem pixelada e parada, tá complicado",,,FALHA
+20,Esse juiz travou o jogo com cartão atrás de cartão,,,JOGO
+21,"Já voltou, valeu equipe",,,NORMALIZADO
+22,"kkkk minha tela congelou na cara da atacante, que expressão",,,FALHA
+23,"Aqui funcionando normal, mas vi reclamação no chat",,,INCONCLUSIVO
+24,"Tá rodando de novo? Não sei, faz um tempo parado",,,FALHA
+25,"Que golaço, minha vó assistindo comigo chorou",,,JOGO
+26,"Parou tudo, só o chat anda",,,FALHA
+27,"Congelou no meio da jogada, perdi o gol",,,FALHA
+28,Tudo ok por aqui,,,INCONCLUSIVO
+29,Ela congelou na cara do gol!,,,JOGO
+30,"Imagem normalizou, mas ficou um tempo ruim",,,NORMALIZADO

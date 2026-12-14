@@ -1,0 +1,857 @@
+{
+  "resumo": {
+    "total": 30,
+    "por_categoria": {
+      "FALHA": 12,
+      "JOGO": 9,
+      "NORMALIZADO": 3,
+      "INCONCLUSIVO": 6
+    },
+    "falha_ia": 12,
+    "falha_keyword": 14,
+    "divergentes": 14,
+    "divergencia_pct": 46.7,
+    "so_keyword": [
+      "03",
+      "10",
+      "12",
+      "14",
+      "15",
+      "16",
+      "20",
+      "29"
+    ],
+    "so_ia": [
+      "04",
+      "06",
+      "13",
+      "19",
+      "24",
+      "26"
+    ]
+  },
+  "simulacoes": {
+    "controlado": {
+      "IA": {
+        "alertas": [
+          {
+            "momento_s": 31,
+            "inicio_s": 25,
+            "n_relatos": 3,
+            "espectadores": [
+              "D",
+              "E",
+              "F"
+            ],
+            "intervalo_s": 6,
+            "mensagens": [
+              "02 (D, T+25s): A imagem travou de novo, alguém mais?",
+              "04 (E, T+29s): Minha tela virou uma foto, mas o áudio segue normal",
+              "19 (F, T+31s): Imagem pixelada e parada, tá complicado"
+            ]
+          }
+        ],
+        "relatos_contados": 4,
+        "suprimidos_s": [],
+        "recuperacoes_s": [
+          37
+        ],
+        "linha_do_tempo": [
+          {
+            "segundo": 0,
+            "autor": "A",
+            "id_mensagem": "03",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 3,
+            "autor": "B",
+            "id_mensagem": "12",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 6,
+            "autor": "C",
+            "id_mensagem": "15",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 25,
+            "autor": "D",
+            "id_mensagem": "02",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 27,
+            "autor": "D",
+            "id_mensagem": "17",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 29,
+            "autor": "E",
+            "id_mensagem": "04",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 31,
+            "autor": "F",
+            "id_mensagem": "19",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "ALERTA GERADO"
+          },
+          {
+            "segundo": 33,
+            "autor": "G",
+            "id_mensagem": "10",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 37,
+            "autor": "H",
+            "id_mensagem": "08",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "sinal de recuperação registrado"
+          }
+        ]
+      },
+      "PK": {
+        "alertas": [
+          {
+            "momento_s": 6,
+            "inicio_s": 0,
+            "n_relatos": 3,
+            "espectadores": [
+              "A",
+              "B",
+              "C"
+            ],
+            "intervalo_s": 6,
+            "mensagens": [
+              "03 (A, T+0s): Ela travou o chute na hora H, que defesa!",
+              "12 (B, T+3s): O VAR travou a partida inteira, que demora",
+              "15 (C, T+6s): Eita, a zagueira travou o ataque inteiro"
+            ]
+          }
+        ],
+        "relatos_contados": 6,
+        "suprimidos_s": [],
+        "recuperacoes_s": [],
+        "linha_do_tempo": [
+          {
+            "segundo": 0,
+            "autor": "A",
+            "id_mensagem": "03",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 3,
+            "autor": "B",
+            "id_mensagem": "12",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 6,
+            "autor": "C",
+            "id_mensagem": "15",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "ALERTA GERADO"
+          },
+          {
+            "segundo": 25,
+            "autor": "D",
+            "id_mensagem": "02",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 27,
+            "autor": "D",
+            "id_mensagem": "17",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 29,
+            "autor": "E",
+            "id_mensagem": "04",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 31,
+            "autor": "F",
+            "id_mensagem": "19",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 33,
+            "autor": "G",
+            "id_mensagem": "10",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 37,
+            "autor": "H",
+            "id_mensagem": "08",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          }
+        ]
+      }
+    },
+    "30 mensagens": {
+      "IA": {
+        "alertas": [
+          {
+            "momento_s": 20,
+            "inicio_s": 5,
+            "n_relatos": 3,
+            "espectadores": [
+              "B",
+              "D",
+              "E"
+            ],
+            "intervalo_s": 15,
+            "mensagens": [
+              "02 (B, T+5s): A imagem travou de novo, alguém mais?",
+              "04 (D, T+15s): Minha tela virou uma foto, mas o áudio segue normal",
+              "05 (E, T+20s): kkkkk o narrador tá mais travado que a imagem"
+            ]
+          }
+        ],
+        "relatos_contados": 12,
+        "suprimidos_s": [
+          25,
+          90,
+          130
+        ],
+        "recuperacoes_s": [
+          35,
+          100,
+          145
+        ],
+        "linha_do_tempo": [
+          {
+            "segundo": 0,
+            "autor": "A",
+            "id_mensagem": "01",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 5,
+            "autor": "B",
+            "id_mensagem": "02",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 10,
+            "autor": "C",
+            "id_mensagem": "03",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 15,
+            "autor": "D",
+            "id_mensagem": "04",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 20,
+            "autor": "E",
+            "id_mensagem": "05",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "ALERTA GERADO"
+          },
+          {
+            "segundo": 25,
+            "autor": "F",
+            "id_mensagem": "06",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 30,
+            "autor": "G",
+            "id_mensagem": "07",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 35,
+            "autor": "H",
+            "id_mensagem": "08",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "sinal de recuperação registrado"
+          },
+          {
+            "segundo": 40,
+            "autor": "I",
+            "id_mensagem": "09",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 45,
+            "autor": "J",
+            "id_mensagem": "10",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 50,
+            "autor": "A",
+            "id_mensagem": "11",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 55,
+            "autor": "B",
+            "id_mensagem": "12",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 60,
+            "autor": "C",
+            "id_mensagem": "13",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 65,
+            "autor": "D",
+            "id_mensagem": "14",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 70,
+            "autor": "E",
+            "id_mensagem": "15",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 75,
+            "autor": "F",
+            "id_mensagem": "16",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 80,
+            "autor": "G",
+            "id_mensagem": "17",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 85,
+            "autor": "H",
+            "id_mensagem": "18",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 90,
+            "autor": "I",
+            "id_mensagem": "19",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 95,
+            "autor": "J",
+            "id_mensagem": "20",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 100,
+            "autor": "A",
+            "id_mensagem": "21",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "sinal de recuperação registrado"
+          },
+          {
+            "segundo": 105,
+            "autor": "B",
+            "id_mensagem": "22",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 110,
+            "autor": "C",
+            "id_mensagem": "23",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 115,
+            "autor": "D",
+            "id_mensagem": "24",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 120,
+            "autor": "E",
+            "id_mensagem": "25",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 125,
+            "autor": "F",
+            "id_mensagem": "26",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 130,
+            "autor": "G",
+            "id_mensagem": "27",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 135,
+            "autor": "H",
+            "id_mensagem": "28",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 140,
+            "autor": "I",
+            "id_mensagem": "29",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 145,
+            "autor": "J",
+            "id_mensagem": "30",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "sinal de recuperação registrado"
+          }
+        ]
+      },
+      "PK": {
+        "alertas": [
+          {
+            "momento_s": 20,
+            "inicio_s": 5,
+            "n_relatos": 3,
+            "espectadores": [
+              "B",
+              "C",
+              "E"
+            ],
+            "intervalo_s": 15,
+            "mensagens": [
+              "02 (B, T+5s): A imagem travou de novo, alguém mais?",
+              "03 (C, T+10s): Ela travou o chute na hora H, que defesa!",
+              "05 (E, T+20s): kkkkk o narrador tá mais travado que a imagem"
+            ]
+          }
+        ],
+        "relatos_contados": 14,
+        "suprimidos_s": [
+          70,
+          75,
+          80,
+          85,
+          95
+        ],
+        "recuperacoes_s": [],
+        "linha_do_tempo": [
+          {
+            "segundo": 0,
+            "autor": "A",
+            "id_mensagem": "01",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 5,
+            "autor": "B",
+            "id_mensagem": "02",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 10,
+            "autor": "C",
+            "id_mensagem": "03",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 15,
+            "autor": "D",
+            "id_mensagem": "04",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 20,
+            "autor": "E",
+            "id_mensagem": "05",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "ALERTA GERADO"
+          },
+          {
+            "segundo": 25,
+            "autor": "F",
+            "id_mensagem": "06",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 30,
+            "autor": "G",
+            "id_mensagem": "07",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 35,
+            "autor": "H",
+            "id_mensagem": "08",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 40,
+            "autor": "I",
+            "id_mensagem": "09",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 45,
+            "autor": "J",
+            "id_mensagem": "10",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 50,
+            "autor": "A",
+            "id_mensagem": "11",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 55,
+            "autor": "B",
+            "id_mensagem": "12",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 60,
+            "autor": "C",
+            "id_mensagem": "13",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 65,
+            "autor": "D",
+            "id_mensagem": "14",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 70,
+            "autor": "E",
+            "id_mensagem": "15",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 75,
+            "autor": "F",
+            "id_mensagem": "16",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 80,
+            "autor": "G",
+            "id_mensagem": "17",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 4,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 85,
+            "autor": "H",
+            "id_mensagem": "18",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 4,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 90,
+            "autor": "I",
+            "id_mensagem": "19",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 95,
+            "autor": "J",
+            "id_mensagem": "20",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 3,
+            "evento": "alerta suprimido (incidente ativo)"
+          },
+          {
+            "segundo": 100,
+            "autor": "A",
+            "id_mensagem": "21",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 105,
+            "autor": "B",
+            "id_mensagem": "22",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 110,
+            "autor": "C",
+            "id_mensagem": "23",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 115,
+            "autor": "D",
+            "id_mensagem": "24",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 120,
+            "autor": "E",
+            "id_mensagem": "25",
+            "categoria": "JOGO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 125,
+            "autor": "F",
+            "id_mensagem": "26",
+            "categoria": "FALHA",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 130,
+            "autor": "G",
+            "id_mensagem": "27",
+            "categoria": "FALHA",
+            "conta_falha": true,
+            "espectadores_na_janela": 1,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 135,
+            "autor": "H",
+            "id_mensagem": "28",
+            "categoria": "INCONCLUSIVO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          },
+          {
+            "segundo": 140,
+            "autor": "I",
+            "id_mensagem": "29",
+            "categoria": "JOGO",
+            "conta_falha": true,
+            "espectadores_na_janela": 2,
+            "evento": "relato de falha"
+          },
+          {
+            "segundo": 145,
+            "autor": "J",
+            "id_mensagem": "30",
+            "categoria": "NORMALIZADO",
+            "conta_falha": false,
+            "espectadores_na_janela": 0,
+            "evento": "—"
+          }
+        ]
+      }
+    }
+  }
+}

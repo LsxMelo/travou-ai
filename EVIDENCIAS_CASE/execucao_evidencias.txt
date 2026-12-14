@@ -1,0 +1,5 @@
+evidências geradas em /home/user/workspace/EVIDENCIAS_CASE
+  controlado   IA: alertas em [31] s · suprimidos [] · recuperações [37]
+  controlado   PK: alertas em [6] s · suprimidos [] · recuperações []
+  30 mensagens IA: alertas em [20] s · suprimidos [25, 90, 130] · recuperações [35, 100, 145]
+  30 mensagens PK: alertas em [20] s · suprimidos [70, 75, 80, 85, 95] · recuperações []

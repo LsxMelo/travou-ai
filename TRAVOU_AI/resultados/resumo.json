@@ -1,0 +1,59 @@
+{
+  "total": 30,
+  "por_categoria": {
+    "FALHA": 12,
+    "JOGO": 9,
+    "NORMALIZADO": 3,
+    "INCONCLUSIVO": 6
+  },
+  "falha_ia": 12,
+  "falha_keyword": 14,
+  "divergentes": 14,
+  "divergencia_pct": 46.7,
+  "so_keyword": [
+    "03",
+    "10",
+    "12",
+    "14",
+    "15",
+    "16",
+    "20",
+    "29"
+  ],
+  "so_ia": [
+    "04",
+    "06",
+    "13",
+    "19",
+    "24",
+    "26"
+  ],
+  "simulacao": {
+    "IA": [
+      {
+        "disparo": 31,
+        "inicio": 25,
+        "n_relatos": 3,
+        "n_espectadores": 3,
+        "intervalo_s": 6,
+        "evidencia": "D@25s: A imagem travou de novo, alguém mais? | E@29s: Minha tela virou uma foto, mas o áudio segue normal | F@31s: Imagem pixelada e parada, tá complicado"
+      }
+    ],
+    "PK": [
+      {
+        "disparo": 6,
+        "inicio": 0,
+        "n_relatos": 3,
+        "n_espectadores": 3,
+        "intervalo_s": 6,
+        "evidencia": "A@0s: Ela travou o chute na hora H, que defesa! | B@3s: O VAR travou a partida inteira, que demora | C@6s: Eita, a zagueira travou o ataque inteiro"
+      }
+    ]
+  },
+  "recuperacoes": {
+    "IA": [
+      37
+    ],
+    "PK": []
+  }
+}
